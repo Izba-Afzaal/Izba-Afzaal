@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Pakistan-1a0533?style=for-the-badge&logo=googlemaps&logoColor=C084FC" alt="Pakistan" />
-<img src="https://img.shields.io/badge/Open_to-AI%2FML_Internships-4a148c?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to AI/ML internships" />
+<img src="https://img.shields.io/badge/Open_to-AI%2FML_Engineering_Roles-4a148c?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to AI/ML Engineering Roles" />
 
 </div>
 
