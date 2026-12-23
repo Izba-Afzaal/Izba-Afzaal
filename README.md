@@ -10,7 +10,6 @@
 
 <img src="https://img.shields.io/badge/Pakistan-1a0533?style=for-the-badge&logo=googlemaps&logoColor=C084FC" alt="Pakistan" />
 <img src="https://img.shields.io/badge/Open_to-AI%2FML_Internships-4a148c?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to AI/ML internships" />
-<a href="https://www.instagram.com/lilasmagicworld"><img src="https://img.shields.io/badge/Instagram-%40lilasmagicworld-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @lilasmagicworld" /></a>
 
 </div>
 
@@ -73,7 +72,6 @@
 
 <div align="center">
 
-<a href="https://www.instagram.com/lilasmagicworld"><img src="https://img.shields.io/badge/Instagram-%40lilasmagicworld-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://github.com/Izba-Afzaal"><img src="https://img.shields.io/badge/GitHub-Izba--Afzaal-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
