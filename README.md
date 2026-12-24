@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:4a148c,100:7b1fa2&height=220&section=header&text=Izba%20Afzaal&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=AI%2FML%20Developer%20%7C%20Python%20%E2%80%A2%20NLP%20%E2%80%A2%20Data%20Science&descSize=17&descAlignY=63&fontAlignY=38" width="100%" alt="Izba Afzaal — AI/ML Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:4a148c,100:7b1fa2&height=220&section=header&text=Izba%20Afzaal&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=AI%2FML%20Engineer%20%7C%20Python%20%E2%80%A2%20NLP%20%E2%80%A2%20Data%20Science&descSize=17&descAlignY=63&fontAlignY=38" width="100%" alt="Izba Afzaal — AI/ML Engineer" />
 
 <a href="https://github.com/Izba-Afzaal">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=C084FC&center=true&vCenter=true&width=760&lines=Building+end-to-end+AI%2FML+pipelines;LLM+summarization+%2B+transformer+classification;Turning+raw+data+into+meaningful+insights;Python+%E2%80%A2+NLP+%E2%80%A2+Machine+Learning" alt="Typing animation" />
@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-- 🎓 **BSCS student** and aspiring **AI/ML Engineer** building practical, end-to-end machine learning systems
+- 🎓 **BSCS student** and **AI/ML Engineer** building practical, end-to-end machine learning systems
 - 📰 Built an **end-to-end news NLP pipeline** — 70K-article scraping, LLM summarization, clustering, and fine-tuned RoBERTa classification
 - 🤖 Working with **LLMs, transformers, embeddings, and classical ML** — from data collection to model evaluation
 - 🧩 I enjoy turning raw, messy data into clean pipelines and meaningful insights
